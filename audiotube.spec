@@ -39,6 +39,7 @@ BuildRequires:	cmake(pybind11)
 BuildRequires:	cmake(KF6KirigamiAddons)
 BuildRequires:	cmake(KF6WindowSystem)
 BuildRequires:	cmake(KF6IconThemes)
+BuildRequires:	cmake(KF6Config)
 BuildRequires:	cmake(FutureSQL6)
 BuildRequires:	cmake(QCoro6)
 BuildRequires: qt6-qtbase-theme-gtk3
